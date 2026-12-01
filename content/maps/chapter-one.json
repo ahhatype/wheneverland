@@ -1,0 +1,146 @@
+{
+  "slug": "chapter-one",
+  "title": "Chapter One: Winter Break",
+  "device": "GPSMAP 60CSx",
+  "date": "2009-12-31",
+  "note": "Stops in story order. lat/lng are null until placed on /maps/chapter-one. mark=true where Irene presses MARK in the text.",
+  "waypoints": [
+    {
+      "id": "central-square",
+      "label": "CNTRL SQ",
+      "name": "Indian buffet, Central Square",
+      "time": "16:00",
+      "mark": false,
+      "quote": "trudged through fresh snow into Central Square, where I ate dinner alone at four o'clock at my favorite Indian buffet",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "simmons-start",
+      "label": "SIMMONS",
+      "name": "Simmons Hall (start)",
+      "time": "20:15",
+      "mark": false,
+      "quote": "New Year's Eve. Still. 8:15pm. Simmons Dormitory.",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "bldg7-steps",
+      "label": "77 MASS",
+      "name": "Building 7 steps, Mass Ave",
+      "mark": false,
+      "quote": "That smaller dome is the one I faced from across the four-lane intersection.",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "barker",
+      "label": "BARKER",
+      "name": "Barker Reading Room, under the Great Dome",
+      "mark": true,
+      "quote": "Ceremoniously initiating the Institute's map of war, I pressed MARK.",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "athena-lobby10",
+      "label": "ATHENA",
+      "name": "Athena cluster and tunnel below Lobby 10",
+      "mark": false,
+      "quote": "I descended a long stairwell to the basement below Lobby 10, where there was an Athena computer cluster",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "lobby10-memorial",
+      "label": "LOBBY 10",
+      "name": "Lobby 10, In Memoriam wall",
+      "mark": true,
+      "quote": "I laid my hands on the names of some soldiers before pressing MARK.",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "killian",
+      "label": "KILLIAN",
+      "name": "Killian Court",
+      "mark": false,
+      "quote": "I hopped off the deck, making the first tracks across Killian Courtyard",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "green-building",
+      "label": "GREEN BLD",
+      "name": "Green Building lobby (Building 54)",
+      "mark": true,
+      "quote": "I paused as soon as I reached the glass revolving doors to the lobby, pressed MARK",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "east-campus-courtyard",
+      "label": "EC CRTYRD",
+      "name": "East Campus courtyard, half-pipe build",
+      "mark": false,
+      "quote": "I turned into the courtyard and saw a strobe light in the middle of lots of utility lights",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "infinite",
+      "label": "INFINITE",
+      "name": "Infinite Corridor",
+      "mark": false,
+      "quote": "returned through the nearest hallway to the Infinite corridor of the Institute's campus, where I promptly sat down",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "media-lab",
+      "label": "RAD LAB",
+      "name": "Media Lab (site of the Rad Lab)",
+      "mark": false,
+      "quote": "It's buried under the Media Lab.",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "10-250",
+      "label": "10-250",
+      "name": "Green benches outside 10-250",
+      "mark": false,
+      "quote": "I walked to two big green benches outside 10-250 and took a nap.",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "bldg66",
+      "label": "BLDG 66",
+      "name": "Building 66, tip of the triangle",
+      "mark": true,
+      "quote": "I stood in the center of the tip of the triangle and pressed MARK",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "lobby7",
+      "label": "LOBBY 7",
+      "name": "Lobby 7",
+      "mark": false,
+      "quote": "returned to lobby seven, picked up my coat, hat, gloves",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "simmons-end",
+      "label": "SIMMONS",
+      "name": "Simmons Hall (end)",
+      "mark": false,
+      "quote": "Back in Simmons, I took off my wet clothes",
+      "lat": null,
+      "lng": null
+    }
+  ]
+}

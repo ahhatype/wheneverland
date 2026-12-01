@@ -2,6 +2,17 @@
 
 Source files for 2010s-style GPS maps: a Garmin track drawn over an ArcGIS-looking basemap, made virtually instead of by walking with a device.
 
+## Interactive maps in the site
+
+Each `<slug>.json` here (e.g. `chapter-one.json`) becomes a page at `/maps/<slug>`.
+
+1. `npm run dev`, open `http://localhost:3000/maps/chapter-one`.
+2. The first unplaced stop is selected. Click the map where it happened. The next stop is selected automatically. Drag a square to adjust it.
+3. Placements are kept in your browser. When done, click **Copy JSON** and paste over `chapter-one.json` to save them for everyone.
+4. **Download GPX** gives a real GPX file (waypoints plus track) for QGIS or gpx.studio.
+
+Red squares are stops where Irene presses MARK in the text.
+
 ## Folders
 
 - `tracks/` hand-drawn routes as `.gpx` (one file per route, e.g. `simmons-to-bexley.gpx`)
